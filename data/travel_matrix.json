@@ -1,0 +1,95 @@
+{
+    "status": "demo_estimates",
+    "travel_data": [
+        {
+            "from": 1,
+            "to": 2,
+            "minutes": 15,
+            "cost_per_person": 250
+        },
+        {
+            "from": 1,
+            "to": 3,
+            "minutes": 12,
+            "cost_per_person": 200
+        },
+        {
+            "from": 1,
+            "to": 4,
+            "minutes": 30,
+            "cost_per_person": 400
+        },
+        {
+            "from": 1,
+            "to": 5,
+            "minutes": 12,
+            "cost_per_person": 200
+        },
+        {
+            "from": 1,
+            "to": 6,
+            "minutes": 20,
+            "cost_per_person": 300
+        },
+        {
+            "from": 2,
+            "to": 3,
+            "minutes": 5,
+            "cost_per_person": 100
+        },
+        {
+            "from": 2,
+            "to": 4,
+            "minutes": 35,
+            "cost_per_person": 450
+        },
+        {
+            "from": 2,
+            "to": 5,
+            "minutes": 10,
+            "cost_per_person": 150
+        },
+        {
+            "from": 2,
+            "to": 6,
+            "minutes": 25,
+            "cost_per_person": 350
+        },
+        {
+            "from": 3,
+            "to": 4,
+            "minutes": 30,
+            "cost_per_person": 400
+        },
+        {
+            "from": 3,
+            "to": 5,
+            "minutes": 8,
+            "cost_per_person": 150
+        },
+        {
+            "from": 3,
+            "to": 6,
+            "minutes": 20,
+            "cost_per_person": 300
+        },
+        {
+            "from": 4,
+            "to": 5,
+            "minutes": 35,
+            "cost_per_person": 450
+        },
+        {
+            "from": 4,
+            "to": 6,
+            "minutes": 45,
+            "cost_per_person": 550
+        },
+        {
+            "from": 5,
+            "to": 6,
+            "minutes": 20,
+            "cost_per_person": 300
+        }
+    ]
+}

@@ -1,0 +1,7 @@
+Venue ID: 5
+Name: Minar e Pakistan
+Opening Hours: 07:00 to 19:00
+Entry Fee: 50 PKR (demo estimate)
+Visit Duration: 30 minutes
+Venue Type: outdoor
+Description: National monument commemorating the Pakistan Resolution.

@@ -1,0 +1,7 @@
+Venue ID: 6
+Name: Lahore Zoo
+Opening Hours: 09:00 to 17:00
+Entry Fee: 100 PKR (demo estimate)
+Visit Duration: 120 minutes
+Venue Type: outdoor
+Description: Family attraction featuring a variety of animals.

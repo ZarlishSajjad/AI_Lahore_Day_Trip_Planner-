@@ -1,0 +1,7 @@
+Venue ID: 2
+Name: Lahore Fort
+Opening Hours: 09:00 to 17:00
+Entry Fee: 300 PKR (demo estimate)
+Visit Duration: 60 minutes
+Venue Type: outdoor
+Description: Historic fort and heritage attraction in Lahore.

@@ -1,0 +1,7 @@
+Venue ID: 1
+Name: Lahore Museum
+Opening Hours: 09:00 to 16:00
+Entry Fee: 200 PKR (demo estimate)
+Visit Duration: 60 minutes
+Venue Type: indoor
+Description: Historical museum featuring cultural exhibits and artifacts.

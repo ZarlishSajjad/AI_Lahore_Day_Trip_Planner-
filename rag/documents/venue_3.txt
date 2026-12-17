@@ -1,0 +1,7 @@
+Venue ID: 3
+Name: Badshahi Mosque
+Opening Hours: 08:00 to 20:00
+Entry Fee: 0 PKR (demo estimate)
+Visit Duration: 40 minutes
+Venue Type: indoor
+Description: Historic mosque famous for its Mughal architecture.

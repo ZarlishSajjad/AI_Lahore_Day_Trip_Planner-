@@ -1,0 +1,56 @@
+[
+    {
+        "id": 1,
+        "name": "Lahore Museum",
+        "opening_hours": "09:00 to 16:00",
+        "entry_fee": 200,
+        "visit_duration": 60,
+        "type": "indoor",
+        "description": "Historical museum featuring cultural exhibits and artifacts."
+    },
+    {
+        "id": 2,
+        "name": "Lahore Fort",
+        "opening_hours": "09:00 to 17:00",
+        "entry_fee": 300,
+        "visit_duration": 60,
+        "type": "outdoor",
+        "description": "Historic fort and heritage attraction in Lahore."
+    },
+    {
+        "id": 3,
+        "name": "Badshahi Mosque",
+        "opening_hours": "08:00 to 20:00",
+        "entry_fee": 0,
+        "visit_duration": 40,
+        "type": "indoor",
+        "description": "Historic mosque famous for its Mughal architecture."
+    },
+    {
+        "id": 4,
+        "name": "Shalimar Gardens",
+        "opening_hours": "08:00 to 17:00",
+        "entry_fee": 100,
+        "visit_duration": 45,
+        "type": "outdoor",
+        "description": "Historic Mughal gardens with landscaped grounds and fountains."
+    },
+    {
+        "id": 5,
+        "name": "Minar e Pakistan",
+        "opening_hours": "07:00 to 19:00",
+        "entry_fee": 50,
+        "visit_duration": 30,
+        "type": "outdoor",
+        "description": "National monument commemorating the Pakistan Resolution."
+    },
+    {
+        "id": 6,
+        "name": "Lahore Zoo",
+        "opening_hours": "09:00 to 17:00",
+        "entry_fee": 100,
+        "visit_duration": 120,
+        "type": "outdoor",
+        "description": "Family attraction featuring a variety of animals."
+    }
+]
